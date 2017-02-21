@@ -2,7 +2,7 @@
 
 ## History
 
-ModernNIC was founded by organization [ModernTLD] as a separation from [OpenNIC] in 2017, with the goal in mind to provide services and DNS infrastructure for free to as many people as possible. ModernNIC has had a 100% [[peering]] agreement with OpenNIC since launch.
+ModernNIC was founded by organization [[ModernTLD]] as a separation from [[OpenNIC]] in 2017, with the goal in mind to provide services and DNS infrastructure for free to as many people as possible. ModernNIC has had a 100% [[peering]] agreement with OpenNIC since launch.
 
 ## TLDs
 

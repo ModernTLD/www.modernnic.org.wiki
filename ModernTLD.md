@@ -10,7 +10,7 @@ ModernTLD administrators can be contacted on the [#ModernTLD](https://www.modern
 
 Tier 1 at ModernNIC:
 
-* [[`ns1.modernnic.org`]] - Primary authority for ModernNIC
+* `ns1.modernnic.org` - Primary authority for ModernNIC
 
 Tier 1 at OpenNIC:
 

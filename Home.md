@@ -1,1 +1,3 @@
-Welcome to the www.modernnic.org wiki!
+This wiki is a source of information on [[ModernNIC]] and a drafting area for ModernNIC working groups, policy proposals, and TLD applications. In accordance with our open access policies, our drafts and notes are world readable here on this wiki, and are open to contributions from any community member.
+
+*Note 2017-02-20: The entirety of this wiki is very work-in-progress, alpha type information at the moment. Details posted can and likely will change at a moment's notice while we get everything setup and organized.*

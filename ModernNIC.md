@@ -15,4 +15,4 @@ As of Feb. 2017, ModernNIC provides the following top-level domains.
 | `.o`              | [[ModernTLD]]                   | ModernTLD            |
 | `.nic`            | ModernNIC                       | ModernTLD            |
 
-In addition, we provide full access to [[OpenNIC]] and [[ICANN]] zones. We also intend to provide full peering with any potential future members of the [[Global Alt-Root Federation]].
+In addition, we provide full access to [[OpenNIC]] and [[ICANN]] zones. We also intend to provide full peering with any alternative DNS roots that decide to enter a [[peering]] agreement with us.

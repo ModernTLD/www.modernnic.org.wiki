@@ -13,6 +13,6 @@ As of Feb. 2017, ModernNIC provides the following top-level domains.
 | Top Level Domain  | Leading Organization            | Technical Backend    |
 | ----------------- | ------------------------------- | -------------------- |
 | `.o`              | [[ModernTLD]]                   | ModernTLD            |
-| `.nic`            | [[Global Alt-Root Federation]]  | ModernTLD            |
+| `.nic`            | ModernNIC                       | ModernTLD            |
 
 In addition, we provide full access to [[OpenNIC]] and [[ICANN]] zones. We also intend to provide full peering with any potential future members of the [[Global Alt-Root Federation]].

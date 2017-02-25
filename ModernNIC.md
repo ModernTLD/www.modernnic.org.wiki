@@ -6,6 +6,8 @@ ModernNIC was founded by organization [[ModernTLD]] as a separation from [[OpenN
 
 ## TLDs
 
+*Main Article: [[ModernNIC Namespaces]]*
+
 As of Feb. 2017, ModernNIC provides the following top-level domains.
 
 | Top Level Domain  | Leading Organization            | Technical Backend    |

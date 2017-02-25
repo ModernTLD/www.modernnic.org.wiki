@@ -33,8 +33,6 @@ OpenNIC provides resolution of select other alternative DNS roots.
 * [[New Nations]]: `.ku`, `.te`, `.ti`, `.uu`
 * [[FurNIC]]: `.fur`
 
-OpenNIC is not yet a part of the [[Global Alt-Root Federation]], however it is our hope that they will be our second official member in the organization.
-
 ## History
 
 On June 1, 2000, [an article](http://wiki.opennicproject.org/files/OpenNIC/K5%20An%20Immodest%20DNS%20Proposal.html) was posted on kuro5hin.org advocating a democratically governed domain name system. The first OpenNIC servers went into operation July of that year.

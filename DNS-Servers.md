@@ -4,11 +4,11 @@ This is a list of all our current **DNS Servers**. These servers provide access 
 
 **Tier 2** servers are recursive open resolvers. They provide access to the ModernNIC network from clients. **These should be used when [setting up with ModernNIC](Getting Started).** We try to somewhat limit the amount of servers on this list for reliability purposes, but you can always [set up your own Tier 2](Creating a Tier 2 Server) server, public or private, if you're so inclined. If you want your server added to this list, please contact us on [[IRC]] or the [[Mailing List]]
 
-| Hostname | IP Address(es) | Operator | Location | Sponsor |
-| -------- | -------------- | -------- | -------- | ------- |
-| ns1.us.t2.modern.nic | 138.197.25.214<br>2604:a880:800:10::1f02:d001 | Jonah Aragon | New York, NY, US | [[ModernTLD]] |
-| ns2.us.t2.modern.nic | 13.65.149.11 | Jonah Aragon | San Antonio, TX, US | [[ModernTLD]] |
-| ns3.us.t2.modern.nic | 52.173.73.208 | Jonah Aragon | Iowa, US | [[ModernTLD]] |
+| Hostname | IP Address(es) | Operator | Location |
+| -------- | -------------- | -------- | -------- |
+| ns1.us.t2.modern.nic | 138.197.25.214<br>2604:a880:800:10::1f02:d001 | [[ModernTLD]] | New York, NY, US |
+| ns2.us.t2.modern.nic | 13.65.149.11 | [[ModernTLD]] Jonah Aragon | San Antonio, TX, US |
+| ns3.us.t2.modern.nic | 52.173.73.208 | [[ModernTLD]] | Iowa, US |
 
 ## Tier 1
 

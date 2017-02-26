@@ -9,6 +9,8 @@
 *Main Article: [[Peered Roots]]*
 
 * `.core`
+* `.core.nic`
+* `.startup`
 
 ## About CoreNIC
 

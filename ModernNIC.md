@@ -10,9 +10,9 @@ ModernNIC was founded by organization [[ModernTLD]] as a separation from [[OpenN
 
 As of Feb. 2017, ModernNIC provides the following top-level domains.
 
-| Top Level Domain  | Leading Organization            | Technical Backend    |
-| ----------------- | ------------------------------- | -------------------- |
-| `.o`              | [[ModernTLD]]                   | ModernTLD            |
-| `.modern.nic`     | ModernNIC                       | ModernTLD            |
+| Top Level Domain | Leading Organization | Technical Backend |
+| ---------------- | -------------------- | ----------------- |
+| [`.o`](%22.o%22-Charter) | [[ModernTLD]] | ModernTLD |
+| [`.modern.nic`](%22.nic%22-Charter) | ModernNIC | ModernTLD |
 
 In addition, we provide full access to [[OpenNIC]] and [[ICANN]] zones. We also intend to provide full peering with any alternative DNS roots that decide to enter a [[peering]] agreement with us.

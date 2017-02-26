@@ -8,11 +8,25 @@ ModernTLD administrators can be contacted on the [#ModernTLD](https://www.modern
 
 ## Servers in Operation
 
+*Also see: [[DNS Servers]]*
+
+Tier 0 at [[ModernNIC]]:
+
+* `ns1.t0.modern.nic`
+* `ns2.t0.modern.nic`
+
 Tier 1 at ModernNIC:
 
-* `ns1.modernnic.org` - Primary authority for ModernNIC
+* `ns1.t1.modern.nic` - `.o` `.modern.nic`
+* `ns2.t1.modern.nic` - `.o` `.modern.nic`
 
-Tier 1 at OpenNIC:
+Tier 2 at ModernNIC:
+
+* `ns1.us.t2.modern.nic` - `138.197.25.214` `2604:a880:800:10::1f02:d001`
+* `ns2.us.t2.modern.nic` - `13.65.149.11`
+* `ns3.us.t2.modern.nic` - `52.173.73.208`
+
+Tier 1 at [[OpenNIC]]:
 
 * `ns11.opennic.glue` - Former OpenNIC authority for `.o`, now resolves [[peering]] requests from OpenNIC to ModernNIC, and vice versa.
 

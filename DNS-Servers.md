@@ -7,7 +7,7 @@ This is a list of all our current **DNS Servers**. These servers provide access 
 | Hostname | IP Address(es) | Operator | Location |
 | -------- | -------------- | -------- | -------- |
 | ns1.us.t2.modern.nic | 138.197.25.214<br>2604:a880:800:10::1f02:d001 | [[ModernTLD]] | New York, NY, US |
-| ns2.us.t2.modern.nic | 13.65.149.11 | [[ModernTLD]] Jonah Aragon | San Antonio, TX, US |
+| ns2.us.t2.modern.nic | 13.65.149.11 | [[ModernTLD]] | San Antonio, TX, US |
 | ns3.us.t2.modern.nic | 52.173.73.208 | [[ModernTLD]] | Iowa, US |
 
 ## Tier 1

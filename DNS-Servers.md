@@ -1,4 +1,4 @@
-This is a list of all our current **DNS Servers**. These servers provide access to and authority over the [[ModernNIC]] network. [Tier 2](#Tier 2) servers are the servers that should be used when [configuring your devices](Getting Started), *not* [Tier 1](#Tier 1) or [Tier 0](#Tier 0) servers. More details below.
+This is a list of all our current **DNS Servers**. These servers provide access to and authority over the [[ModernNIC]] network. [Tier 2](#Tier-2) servers are the servers that should be used when [configuring your devices](Getting Started), *not* [Tier 1](#Tier-1) or [Tier 0](#Tier-0) servers. More details below.
 
 ## Tier 2
 

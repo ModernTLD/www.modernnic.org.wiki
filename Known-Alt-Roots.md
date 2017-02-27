@@ -46,4 +46,4 @@ OpenNIC (also referred to as the OpenNIC Project) is a user owned and controlled
 
 **FreeNIC** is a decentralized "proof of concept" DNS project created as an alternative to [InterNIC](ICANN). They currently provide `angel` `fem` `gris` `nic` `smart` `quoque` `radio` `silicon`.
 
-* Regrettably, we cannot respect FreeNIC's domain claims as they have no central authority for checking domains, etc. and cannot guarantee mutual compatibility.
+* Regrettably, we cannot respect FreeNIC's domain claims as they have no central authority for checking domains, etc., and therefore we cannot guarantee mutual compatibility: "Everything is up for grabs on FreeNIC, including .com and .net." -- Angelica (FreeNIC founder) via the OpenNIC IRC channel.

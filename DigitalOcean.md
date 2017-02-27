@@ -35,3 +35,9 @@ runcmd:
   - sed -i -e 1,6d /etc/bind/named.conf.default-zones
   - systemctl restart bind9
 ```
+
+Simply check the **User Data** box when creating your droplet and paste the above information, like so:
+
+![](http://i.imgur.com/oDMjh6o.png)
+
+**[Using this referral link](https://m.do.co/c/fb6730f5bb99) will grant you $10 in free credit with DigitalOcean, enough for 2 months of operation, as well as support ModernNIC's infrastructure!**

@@ -16,17 +16,17 @@ write_files:
     content: |
       zone "." IN{
          type slave;
-         file "/var/cache/bind/modernnic/root.zone";
+         file "/var/cache/bind/root.zone";
          masters { 45.55.112.199; 191.237.46.141; };
       };
       zone "modern.nic" IN{
          type slave;
-         file "/var/cache/bind/modernnic/modern.nic.zone";
+         file "/var/cache/bind/modern.nic.zone";
          masters { 13.66.220.236; 52.175.202.64; };
       };
       zone "o" IN{
          type slave;
-         file "/var/cache/bind/modernnic/o.zone";
+         file "/var/cache/bind/o.zone";
          masters { 13.66.220.236; 52.175.202.64; };
       };
 runcmd:

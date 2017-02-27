@@ -2,6 +2,8 @@ This is an informative list of the Alternative DNS Roots we are aware of and res
 
 If you operate an alt-root and would like to be added to this list, please reach out to us on [[IRC]] or our [[Mailing List]]. Of note: **simply because an alt-root was added to this list does not mean ModernNIC peers with their domains.** We simply respect the claims they've made and will not conflict with them, and respectfully ask they do the same. If an alt-root creates a [namespace](Namespaces) (TLD) that conflicts with a zone [ModernNIC offers](Namespaces), we cannot guarantee future compatibility with said alt-root and they will be removed from this list.
 
+*For a list of alt-roots we currently **peer** with, see [[Peered Roots]].*
+
 ## Alt-roots we respect
 
 ### CoreNIC
